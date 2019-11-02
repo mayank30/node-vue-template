@@ -43,3 +43,4 @@ yarn-error.log
 
 # DB config data
 /backend/config/options.js
+config.bat
