@@ -39,10 +39,10 @@
   "name": "node-vue-template-backend",
   "private": true,
   "scripts": {
-    "dev": "nodemon ./bin/www --config nodemon.json",
+    "dev": "node init && nodemon ./bin/www --config nodemon.json",
     "generate-models": "node ./db/generate-models",
     "lint": "eslint --fix ./",
-    "start": "node ./bin/www"
+    "start": "node init && node ./bin/www"
   },
   "version": "0.1.0"
 }
